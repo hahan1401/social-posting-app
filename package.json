@@ -28,6 +28,7 @@
     "@types/react-dom": "^18",
     "eslint": "^9.10.0",
     "eslint-config-next": "14.2.9",
+    "eslint-plugin-react": "^7.35.2",
     "globals": "^15.9.0",
     "postcss": "^8",
     "postcss-lit": "^1.1.1",

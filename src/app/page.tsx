@@ -1,7 +1,7 @@
-import { DashboardIcon } from "@radix-ui/react-icons";
+import { auth } from '@/auth';
 
-export default function Home() {
+export default async function Home() {
+  const session = await auth();
+  console.log('sessawait authon', session);
   return <main></main>;
-	AsyncDisposableStack	DashboardIcon
-		
 }

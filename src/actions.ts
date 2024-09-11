@@ -3,6 +3,6 @@
 import { signIn } from './auth';
 
 export const signInWithGoogle = async () =>
-	await signIn('google', {
-		redirectTo: 'http://localhost:3000/',
-	});
+  await signIn('google', {
+    redirectTo: '/',
+  });
