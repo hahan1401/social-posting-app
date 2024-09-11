@@ -2,26 +2,80 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: 255 255 255;
+    --foreground: 142 22 19;
+    --card: 255 255 255;
+    --card-foreground: 142 22 19;
+    --popover: 255 255 255;
+    --popover-foreground: 142 22 19;
+    --primary: 27 39 58;
+    --primary-foreground: 245 245 250;
+    --secondary: 245 246 249;
+    --secondary-foreground: 27 39 58;
+    --muted: 245 246 249;
+    --muted-foreground: 104 110 118;
+    --accent: 245 246 249;
+    --accent-foreground: 27 39 58;
+    --destructive: 255 60 60;
+    --destructive-foreground: 245 245 250;
+    --border: 234 236 240;
+    --input: 234 236 240;
+    --ring: 142 22 19;
+    --chart-1: 255 111 61;
+    --chart-2: 67 175 110;
+    --chart-3: 63 105 156;
+    --chart-4: 159 225 114;
+    --chart-5: 240 171 65;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 142 22 19;
+    --foreground: 245 245 250;
+    --card: 142 22 19;
+    --card-foreground: 245 245 250;
+    --popover: 142 22 19;
+    --popover-foreground: 245 245 250;
+    --primary: 245 245 250;
+    --primary-foreground: 27 39 58;
+    --secondary: 36 44 57;
+    --secondary-foreground: 245 245 250;
+    --muted: 36 44 57;
+    --muted-foreground: 126 132 157;
+    --accent: 36 44 57;
+    --accent-foreground: 245 245 250;
+    --destructive: 160 49 49;
+    --destructive-foreground: 245 245 250;
+    --border: 36 44 57;
+    --input: 36 44 57;
+    --ring: 198 198 217;
+    --chart-1: 68 179 255;
+    --chart-2: 42 153 153;
+    --chart-3: 255 128 77;
+    --chart-4: 153 102 204;
+    --chart-5: 255 102 153;
   }
 }
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-primary;
+  } 
+}
+
+html {
+  height: 100%;
+
+  @apply bg-black; 
+} 
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+  height: 100%;
 }

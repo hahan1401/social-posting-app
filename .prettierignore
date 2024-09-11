@@ -1,0 +1,18 @@
+package.json
+./yarn.lock
+
+# config files
+.eslintrc.cjs
+.prettierrc.cjs
+.yarnrc.yml
+next.config.js
+postcss.config.js
+tailwind.config.ts
+
+# etc
+tsconfig.json
+README.md
+.vscode
+
+.prettierignore
+.stylelintignore
