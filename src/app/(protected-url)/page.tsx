@@ -2,6 +2,5 @@ import { auth } from '@/auth';
 
 export default async function Home() {
   const session = await auth();
-  console.log('sessawait authon', session);
-  return <main></main>;
+  return <main className='flex h-full w-full min-w-0 flex-1 flex-col'>asd</main>;
 }

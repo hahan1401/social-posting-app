@@ -11,14 +11,15 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       trigger,
     }: {
       token: JWT;
-      user: (User | AdapterUser) & { token?: string };
+      user: User | AdapterUser;
       trigger?: 'signIn' | 'signUp' | 'update';
     }) {
       if (trigger === 'signIn') {
-        token.accessToken = user.token;
+        token.accessToken = user.accessToken;
         token.refreshToken = user.refreshToken;
         token.expiresIn = user.expiresIn;
         token.expiresAt = user.expiresAt;
+        token.avatarUrl = user.avatarUrl;
       }
       return token;
     },
@@ -27,6 +28,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       session.user.refreshToken = token.refreshToken;
       session.user.expiresIn = token.expiresIn;
       session.user.expiresAt = token.expiresAt;
+      session.user.avatarUrl = token.avatarUrl;
       return session;
     },
   },
@@ -47,11 +49,12 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
           email: profile.email,
           id: profile.id,
           name: profile.name,
-          token: token.access_token,
+          accessToken: token.access_token,
           refreshToken: token.refresh_token,
           expiresIn: token.expires_in,
           expiresAt: token.expires_at,
-        } as User;
+          avatarUrl: profile.picture,
+        };
       },
     }),
   ],

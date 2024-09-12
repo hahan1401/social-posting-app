@@ -1,0 +1,9 @@
+.actived-link {
+    @apply bg-black;
+
+    :global {
+        a {
+            @apply rounded-full border-[10px] border-l-0 border-r-0 border-black
+        }
+    }
+}
