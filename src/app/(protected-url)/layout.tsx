@@ -11,7 +11,7 @@ const layout = ({
       <Header />
       <div className='flex h-full pt-16'>
         <ASide />
-        {children}
+        <div className='w-full'>{children}</div>
       </div>
     </div>
   );

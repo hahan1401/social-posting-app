@@ -15,7 +15,7 @@ const ASide = async () => {
       <div className={`${currentUrl === '' ? styles['actived-link'] : ''}`}>
         <Link
           href={'/'}
-          className='block bg-secondary px-6 py-2 text-lg font-semibold'
+          className='block text-nowrap bg-secondary px-6 py-2 text-lg font-semibold'
         >
           {t('publishPosts')}
         </Link>
@@ -23,7 +23,7 @@ const ASide = async () => {
       <div className={`${currentUrl === 'connections' ? styles['actived-link'] : ''}`}>
         <Link
           href={'/connections'}
-          className='block bg-secondary px-6 py-2 text-lg font-semibold'
+          className='block text-nowrap bg-secondary px-6 py-2 text-lg font-semibold'
         >
           {t('connections')}
         </Link>
