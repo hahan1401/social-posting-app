@@ -13,7 +13,6 @@ import {
 } from '../ui/DropdownMenu';
 
 export const UserAvatar = ({ session }: { session?: Session | null }) => {
-  console.log('session', session);
   const t = useTranslations('common');
   return (
     <div

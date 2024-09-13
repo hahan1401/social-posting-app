@@ -1,19 +1,20 @@
+'use client';
+
+import { useGetTestData } from '@/api/queries';
+import { toQueryString } from '@/lib/utils';
 import { ColumnDef } from '@tanstack/react-table';
+import { useSearchParams } from 'next/navigation';
 import { DataTable } from '../ui/Table';
 import { Trash } from '../ui/icons';
 
 export const ConnectionsTable = () => {
-  const data = [
-    {
-      id: '728ed52f',
-      amount: 100,
-      status: 'pending',
-      email: 'm@example.com',
-    },
-  ];
+  const searchParams = useSearchParams();
+
+  const { data, isFetching } = useGetTestData(toQueryString(searchParams));
+
   const columns: ColumnDef<unknown>[] = [
     {
-      accessorKey: 'status',
+      accessorKey: 'index',
       header: 'Status',
     },
     {
@@ -34,7 +35,9 @@ export const ConnectionsTable = () => {
   return (
     <DataTable
       columns={columns}
-      data={data}
+      data={data?.responseData?.data ?? []}
+      isLoading={isFetching}
+      total={data?.responseData?.total ?? 0}
     />
   );
 };

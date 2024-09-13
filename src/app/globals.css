@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
+  /* :root {
     --background: 255 255 255;
     --foreground: 142 22 19;
     --card: 255 255 255;
@@ -29,15 +29,15 @@
     --chart-4: 159 225 114;
     --chart-5: 240 171 65;
     --radius: 0.5rem;
-  }
+  } */
 
-  .dark {
-    --background: 142 22 19;
+  /* :root {
+    --background: 245 245 250;
     --foreground: 245 245 250;
     --card: 142 22 19;
     --card-foreground: 245 245 250;
-    --popover: 142 22 19;
-    --popover-foreground: 245 245 250;
+    --popover: 255 255 255;
+    --popover-foreground: 142 22 19;
     --primary: 245 245 250;
     --primary-foreground: 27 39 58;
     --secondary: 36 44 57;
@@ -56,7 +56,8 @@
     --chart-3: 255 128 77;
     --chart-4: 153 102 204;
     --chart-5: 255 102 153;
-  }
+    --radius: 0.5em;
+  } */
 }
 
 
@@ -78,4 +79,21 @@ html {
 
 body {
   height: 100%;
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-primary-foreground;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary rounded-3xl;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary-foreground/70;
+  }
+
 }

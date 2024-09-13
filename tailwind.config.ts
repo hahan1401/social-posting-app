@@ -20,11 +20,11 @@ const config: Config = {
   				DEFAULT: 'rgba(var(--popover) / <alpha-value>)',
   				foreground: 'rgba(var(--popover-foreground) / <alpha-value>)'
   			},
-  			primary: {
+  			secondary: {
   				DEFAULT: 'rgba(var(--secondary) / <alpha-value>)',
   				foreground: 'rgba(var(--secondary-foreground) / <alpha-value>)'
   			},
-  			secondary: {
+  			primary: {
   				DEFAULT: 'rgba(var(--primary) / <alpha-value>)',
   				foreground: 'rgba(var(--primary-foreground) / <alpha-value>)'
   			},

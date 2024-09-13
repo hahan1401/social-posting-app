@@ -1,19 +1,35 @@
 'use client';
 
-import { signInWithGoogle } from '@/actions';
-import { Button } from '@/components/ui/Button';
+import { Button, SplashContent } from 'hahan-ui-lib';
 
 const page = () => {
   return (
     <div className='flex h-full flex-col items-center justify-center'>
-      <p className='mb-5'>Management and publish content to your social fanpages simultaneously</p>
+      <p className='mb-5 bg-primary text-secondary'>
+        Management and publish content to your social fanpages simultaneously
+      </p>
+
+      <SplashContent>
+        <p className='mb-5 bg-secondary text-secondary-foreground'>
+          Management and publish content to your social fanpages simultaneously
+        </p>
+      </SplashContent>
       <Button
+        variant={'default'}
+        // backgroundColor='#fff'
+        // style={{ '--color-primary': '255 255 255' }}
+        // size='small'
+        // primary
+      >
+        asdasd
+      </Button>
+      {/* <Button
         onClick={() => {
           signInWithGoogle();
         }}
       >
         Signin with Google
-      </Button>
+      </Button> */}
     </div>
   );
 };

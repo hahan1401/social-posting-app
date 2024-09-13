@@ -11,14 +11,9 @@
   "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  // "[scss]": {
-  //   "editor.defaultFormatter": "esbenp.prettier-vscode"
-  // },
-  "css.lint.unknownAtRules": "ignore",
-  // "stylelint.validate": [
-  //   "css",
-  //   "scss"
-  // ],
+  "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
   "editor.formatOnSave": true,
 "editor.codeActionsOnSave": [
   "source.organizeImports",

@@ -1,4 +1,5 @@
 import { auth } from '@/auth';
+import dayjs from 'dayjs';
 import { NextRequest, NextResponse } from 'next/server';
 
 const PUBLIB_URL = ['/login'];
@@ -9,7 +10,7 @@ const PUBLIB_URL = ['/login'];
 // });
 
 const authMiddleware = auth((req) => {
-  if (!req.auth || (req.auth.user?.expiresAt ?? 0) < parseInt(new Date().valueOf().toString().slice(0, -3))) {
+  if (!req.auth || (req.auth.user?.expiresAt ?? 0) < dayjs().valueOf()) {
     // return signOut({ redirect: true, redirectTo: '/login' });
     return NextResponse.redirect(new URL('/logout', req.url));
   }

@@ -1,3 +1,4 @@
+import Provider from '@/components/Provider';
 import type { Metadata } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
@@ -29,7 +30,9 @@ export default async function RootLayout({
   return (
     <html lang='en'>
       <NextIntlClientProvider messages={messages}>
-        <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>{children}</body>
+        <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+          <Provider>{children}</Provider>
+        </body>
       </NextIntlClientProvider>
     </html>
   );
